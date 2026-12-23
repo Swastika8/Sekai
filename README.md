@@ -59,3 +59,4 @@ I use these commands to test and run the full journal and studio together. The s
 If I host the studio, I’ll use a Node.js service with HTTPS and a persistent disk for `SEKAI_DATA_DIR`. I’ll set `SEKAI_PUBLIC_ORIGIN` to the public HTTPS origin and initialize the owner password before launch. I keep the database outside Git because it holds my private drafts and authentication records. I use a consistent SQLite backup when moving an existing journal.
 
 I keep more details about the garden and its settings in my [setup, configuration, and artwork notes](frontend/README.md).
+Soon enough the blogs will start uploading, stay tuned!
